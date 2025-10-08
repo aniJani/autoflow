@@ -1,0 +1,3 @@
+# defines workspace packages for pnpm
+packages:
+  - 'packages/*'

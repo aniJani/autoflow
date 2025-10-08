@@ -1,0 +1,19 @@
+// In autoflow/tsconfig.json
+{
+    // This tells the root config not to compile any files itself.
+    // Its only job is to manage the projects listed in "references".
+    "files": [],
+    // This lists all the packages that `tsc --build` needs to be aware of.
+    "references": [
+        {
+            "path": "packages/core"
+        },
+        {
+            "path": "packages/dsl"
+        },
+        {
+            "path": "packages/type-tests"
+        }
+    ],
+    "extends": "./tsconfig.base.json"
+}

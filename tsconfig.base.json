@@ -1,0 +1,27 @@
+{
+    "compilerOptions": {
+        // Standard modern TS settings
+        "target": "ES2020",
+        "module": "CommonJS",
+        "moduleResolution": "Node",
+        "strict": true,
+        "declaration": true,
+        "composite": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        // The Path Alias Configuration
+        "baseUrl": ".",
+        "paths": {
+            "@autoflow/core": [
+                "packages/core/src"
+            ],
+            "@autoflow/dsl": [
+                "packages/dsl/src"
+            ],
+            // A useful pattern for the future:
+            "@autoflow/*": [
+                "packages/*/src"
+            ]
+        }
+    }
+}

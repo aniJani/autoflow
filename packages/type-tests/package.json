@@ -1,0 +1,15 @@
+{
+    "name": "@autoflow/type-tests",
+    "version": "0.0.1",
+    "private": true,
+    "scripts": {
+        "check:types": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@autoflow/core": "workspace:*",
+        "@autoflow/dsl": "workspace:*"
+    },
+    "devDependencies": {
+        "typescript": "^5.0.0"
+    }
+}
